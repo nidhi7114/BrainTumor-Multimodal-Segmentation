@@ -1,0 +1,9 @@
+﻿cff-version: 1.2.0
+message: "If you use this software in your research, please cite this repository."
+title: "Multimodal Brain Tumor Segmentation Using 3D Deep Learning and Explainable AI"
+authors:
+  - family-names: Akepati
+    given-names: Sai Sannidhi
+type: software
+version: 0.1.0
+license: MIT

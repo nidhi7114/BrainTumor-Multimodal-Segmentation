@@ -1,0 +1,28 @@
+﻿# Deep Learning
+torch>=2.5,<3
+monai>=1.4,<2
+
+# Medical Imaging
+nibabel>=5.2
+SimpleITK>=2.3
+
+# Scientific Computing
+numpy>=1.26,<3
+scipy>=1.11
+pandas>=2.1
+scikit-learn>=1.4
+
+# Visualization
+matplotlib>=3.8
+
+# Explainable AI
+captum>=0.7
+
+# Utilities
+PyYAML>=6
+tqdm>=4.66
+
+# Development
+jupyterlab>=4
+ipykernel>=6
+pytest>=8
